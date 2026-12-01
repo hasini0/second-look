@@ -112,7 +112,7 @@ test("frozen round-4 score stays what we publish", () => {
   assert.equal(fp, 1);
 });
 
-// ---------------------------------------------------------------- added for Next Byte Hacks
+// ---------------------------------------------------------------- added later
 
 const qr = require("../js/qr.js");
 

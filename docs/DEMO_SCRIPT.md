@@ -1,6 +1,6 @@
 # Demo video script (about 3:00)
 
-Next Byte's rules ask for 2–5 minutes covering **what it does, how it works and the problem it solves**; the overview page says 1–3 minutes. Aim for 2:30–3:00 to satisfy both.
+Aim for 2:30–3:00 covering what it does, how it works and the problem it solves.
 
 Record at desktop width in Chrome (the QR scanner needs Chrome or Edge). Speak slowly. Before recording, open `docs/demo-qr/fake-refund-upi.png` on your phone screen (or print it), so you can hold it up to the camera.
 

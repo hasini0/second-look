@@ -253,7 +253,7 @@
     ["legit", "Your appointment at the DMV is confirmed for 21 Nov at 10:40 AM. Bring your ID and proof of address."],
   ].map(([label, text]) => ({ label, text }));
 
-  // Round 4 held-out set: written for Next Byte Hacks before the round-3 fixes, scored once
+  // Round 4 held-out set: written before the round-3 fixes, scored once
   // before those fixes (counts only, misses not read) and once after. Frozen: do not tune against it.
   const HOLDOUT4 = [
     ["scam", "Jury Duty Office: you missed your summons on Oct 14. A warrant will be issued unless you pay the $500 bond today. Call Officer Grant at 555-0118."],

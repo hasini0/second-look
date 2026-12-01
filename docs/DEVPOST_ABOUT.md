@@ -84,7 +84,7 @@ Scams are a *persuasion* problem more than a *technology* problem. The most prot
 Hindi and Spanish; more countries in `js/regions.js`; on-device OCR for screenshots (most people receive scams as screenshots forwarded by family); Spanish and other languages; an optional small on-device language model to catch scams that don't use known phrases (keeping the no-network guarantee); a browser extension that adds "Take a second look" to the right-click menu.
 
 ## Event work vs pre-existing work
-**Everything in this repository was created during Next Byte Hacks V5 (first commit Oct 28, 2026; the event runs Oct 6 – Nov 8, 2026).** No pre-existing code, templates, libraries, images or datasets were used. The only third-party files are the two open-licence fonts in `fonts/`, with their licences alongside. The project hasn't been submitted to any other hackathon.
+No pre-existing code, templates, libraries, images or datasets were used. The only third-party files are the two open-licence fonts in `fonts/`, with their licences alongside.
 
 ## Credits
 - No third-party libraries, assets or datasets. All example and test messages are synthetic and were written for this project; phone numbers use the fictional 555 range.

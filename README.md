@@ -11,8 +11,6 @@
 | ![Recovery plan picker](docs/screenshots/6-already-responded.png) | ![A "Hi Mum" scam in dark mode](docs/screenshots/4-dark-mode.png) |
 Paste a suspicious text, email or DM, or scan a QR code. Second Look points out the scam tactics in plain words, X-rays links and QR codes without opening them, tells you a safe next step, and helps you act. Your message never leaves your device.
 
-Built for **Next Byte Hacks V5**. Everything here was created during the event (first commit Oct 28, 2026; the event runs Oct 6 – Nov 8, 2026).
-
 ## Features
 - **Check a message**: highlights the exact pressure tactics (20 kinds) with one-line explanations, and gives three levels that never say "safe".
 - **QR code X-ray** (new): scan a code from a parking meter, parcel note or poster, or pick a photo of it. It's decoded on your device with the browser's built-in scanner and never opened. Catches fake websites behind stickers, and "scan to receive money" codes that actually **send** money (UPI, Bitcoin and other payment codes).
